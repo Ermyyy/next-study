@@ -5,6 +5,6 @@ export const metadata: Metadata = {
     title: 'Profile'
 }
 
-export function page({}: Props) {
+export default function page({}: Props) {
     return <div>Profile</div>
 }
